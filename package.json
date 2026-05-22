@@ -41,7 +41,7 @@
     "istanbul": "0.2.3",
     "browserify": "4.2.1",
     "engine.io": "Automattic/engine.io#08afdc",
-    "express": "3.4.8",
+    "express": "4.22.0",
     "blob": "0.0.2"
   },
   "scripts": {
